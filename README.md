@@ -1,2 +1,2 @@
 # Stallion-Releases
-Stallion releses
+Stallion releases
